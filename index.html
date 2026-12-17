@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartlymart.ng | Shop Smart</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #172033;
+    }
+
+    header {
+      background: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px #ddd;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #1749bd;
+    }
+
+    .logo span {
+      color: #ff7900;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #172033;
+      margin-left: 15px;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #1749bd, #08235e);
+      color: white;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff7900;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .search {
+      padding: 25px;
+      text-align: center;
+    }
+
+    .search input {
+      width: 90%;
+      max-width: 500px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .products {
+      padding: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .products h2 {
+      margin-bottom: 25px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #ddd;
+    }
+
+    .picture {
+      background: #e9efff;
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 50px;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      margin-top: 15px;
+      font-size: 16px;
+    }
+
+    .price {
+      color: #1749bd;
+      font-weight: bold;
+      margin: 12px 0;
+    }
+
+    .card button {
+      background: #1749bd;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    footer {
+      background: #101b35;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+    }
+
+    @media (min-width: 700px) {
+      .grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Kartlymart<span>.</span></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#footer">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Everything You Need, All in One Place.</h1>
+    <p>Discover amazing products from trusted Nigerian sellers.</p>
+    <a href="#products" class="btn">Start Shopping</a>
+  </section>
+
+  <section class="search">
+    <input type="text" placeholder="Search products...">
+  </section>
+
+  <section class="products" id="products">
+    <h2>Featured Products</h2>
+
+    <div class="grid">
+      <div class="card">
+        <div class="picture">👟</div>
+        <h3>Classic Sneakers</h3>
+        <p class="price">₦35,000</p>
+        <button>View Product</button>
+      </div>
+
+      <div class="card">
+        <div class="picture">🎧</div>
+        <h3>Wireless Headphones</h3>
+        <p class="price">₦28,000</p>
+        <button>View Product</button>
+      </div>
+
+      <div class="card">
+        <div class="picture">⌚</div>
+        <h3>Luxury Wristwatch</h3>
+        <p class="price">₦45,000</p>
+        <button>View Product</button>
+      </div>
+
+      <div class="card">
+        <div class="picture">🎒</div>
+        <h3>Travel Backpack</h3>
+        <p class="price">₦22,000</p>
+        <button>View Product</button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <h2>Kartlymart.ng</h2>
+    <p>Shop Smart. Live Better.</p>
+    <p>© 2026 Kartlymart.ng</p>
+  </footer>
+
+</body>
+  </html>
+                                
