@@ -478,6 +478,47 @@ function toggleCart() {
 }
 
 renderProducts();
+function checkout() {
+  if (cart.length === 0) {
+    alert("Your cart is empty!");
+    return;
+  }
+
+  const name = prompt("Enter your full name:");
+  if (!name) return;
+
+  const phone = prompt("Enter your phone number:");
+  if (!phone) return;
+
+  const address = prompt("Enter your delivery address:");
+  if (!address) return;
+
+  const total = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0
+  );
+
+  const order = {
+    customer: name,
+    phone: phone,
+    address: address,
+    items: cart,
+    total: total,
+    date: new Date().toLocaleString()
+  };
+
+  alert(
+    "Order received!\n\n" +
+    "Customer: " + name +
+    "\nTotal: ₦" + total.toLocaleString() +
+    "\n\nPlease contact the seller to confirm payment and delivery."
+  );
+
+  console.log("Kartlymart Order:", order);
+
+  cart = [];
+  updateCart();
+}
 </script>
 
 </body>
