@@ -524,6 +524,19 @@ function checkout() {
   updateCart();
 }
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://qqeimnzogvpgyjrrclgz.supabase.co/rest/v1/";
+const SUPABASE_KEY = "sb_publishable_SQ_AUKeUm0xce_l0Kbbv1Q_nQcCC1rr";
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+
+console.log("Kartlymart connected to Supabase!");
+</script>
 
 </body>
 </html>
