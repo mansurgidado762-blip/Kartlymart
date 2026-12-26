@@ -521,6 +521,19 @@ function checkout() {
   );
 
   console.log("Kartlymart Order:", order);
+const message =
+  "New Kartlymart Order\n" +
+  "Customer: " + name + "\n" +
+  "Phone: " + phone + "\n" +
+  "Address: " + address + "\n" +
+  "Total: ₦" + total.toLocaleString() + "\n" +
+  "Payment: Pay on Delivery";
+
+const whatsappURL =
+  "https://wa.me/2349064228592?text=" +
+  encodeURIComponent(message);
+
+window.open(whatsappURL, "_blank");
 
   cart = [];
   updateCart();
