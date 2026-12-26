@@ -506,7 +506,7 @@ function checkout() {
     customer: name,
     phone: phone,
     address: address,
-payment: "Pay on Delivery",
+    payment: "Pay on Delivery",
     items: cart,
     total: total,
     date: new Date().toLocaleString()
@@ -515,6 +515,7 @@ payment: "Pay on Delivery",
   alert(
     "Order received!\n\n" +
     "Customer: " + name +
+"\nPayment: Pay on Delivery" +
     "\nTotal: ₦" + total.toLocaleString() +
     "\n\nPlease contact the seller to confirm payment and delivery."
   );
